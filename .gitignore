@@ -1,0 +1,12 @@
+# Private or contact data: kept on this computer only
+private-rules.md
+proposed.csv
+contacts.csv
+ruled_out.csv
+drafts/
+backups/
+working/
+HANDOFF.md
+README.md
+.claude/settings.local.json
+.DS_Store
